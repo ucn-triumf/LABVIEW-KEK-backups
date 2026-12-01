@@ -870,6 +870,7 @@
 		<Item Name="CRYO_MASTER_FULL_RUN4_dev.vi" Type="VI" URL="../CRYO_MASTER_FULL_RUN4_dev.vi"/>
 		<Item Name="CRYO_MASTER_FULL_RUN4.vi" Type="VI" URL="../CRYO_MASTER_FULL_RUN4.vi"/>
 		<Item Name="CRYO_MASTER_FULL_CHF2023.vi" Type="VI" URL="../CRYO_MASTER_FULL_CHF2023.vi"/>
+		<Item Name="monitor_superleak_v3.vi" Type="VI" URL="../monitor_superleak_v3.vi"/>
 		<Item Name="Dependencies" Type="Dependencies">
 			<Item Name="vi.lib" Type="Folder">
 				<Item Name="Simple Error Handler.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Simple Error Handler.vi"/>
@@ -983,6 +984,7 @@
 			</Item>
 			<Item Name="lvanlys.dll" Type="Document" URL="/&lt;resource&gt;/lvanlys.dll"/>
 			<Item Name="BuildPlotLegends_LSI218.vi" Type="VI" URL="../custom/BuildPlotLegends_LSI218.vi"/>
+			<Item Name="Control 1.ctl" Type="VI" URL="../Control 1.ctl"/>
 		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
